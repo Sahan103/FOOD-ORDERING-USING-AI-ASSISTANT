@@ -1,0 +1,33 @@
+:root {
+  --bg-primary: #fff7f0;
+  --bg-secondary: #ffe8d6;
+  --surface: #ffffff;
+  --surface-soft: #fff2e7;
+  --text-primary: #2a1b12;
+  --text-secondary: #6b4b3a;
+  --accent: #e66a2c;
+  --accent-strong: #c64b1e;
+  --accent-soft: #ffd4bb;
+  --border-soft: #f2d6c4;
+  --shadow-soft: 0 10px 24px rgba(170, 77, 29, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text-primary);
+  background: radial-gradient(circle at top, #fffaf6 0%, var(--bg-primary) 50%, var(--bg-secondary) 100%);
+  font-family: Inter, Poppins, system-ui, -apple-system, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: #ffc7a7;
+  color: #3b2012;
+}
